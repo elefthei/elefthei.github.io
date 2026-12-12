@@ -1,7 +1,7 @@
 title: Eleftherios "Lef" Ioannidis
 author: Lef Ioannidis
 interests: >
-  Researcher at Microsoft Research Redmond, working in program verification, programming languages and cryptography. My research goal is to develop proof techniques such that agents can prove complex properties beyond safety, such as liveness, program refinement, equivalence and information-theoretic security properties.
+  Researcher at Microsoft Research (MSR) Redmond, working in program verification, programming languages and cryptography. My research goal is to develop proof techniques such that LLM agents can prove complex mathematical properties of programs at scale. My focus is beyond safety properties, in liveness, program refinement, equivalence and information-theoretic security properties, and beyond single agent workflows, in multi-agent systems and agentic workflows.
 
 bio: >
     I have been working in the [Research in Software Engineering group (RiSE)](https://www.microsoft.com/en-us/research/group/research-software-engineering-rise) since 2025, in the union of Program Verification ([Lean](https://github.com/leanprover/lean4), [FStar](https://github.com/FStarLang/FStar), [Verus](https://github.com/verus-lang/verus)) and Agentic Systems ([GH-AW](https://github.com/github/gh-aw), [Pact](https://github.com/microsoft/pact-lang), [Junco](https://github.com/microsoft/junco)), with the goal of scaling verification to bigger systems and complex properties.
@@ -12,7 +12,7 @@ bio: >
     [Apple](https://www.apple.com/)) and Tech Lead at
     [UnifyID](https://www.rsaconference.com/library/press-release/unifyid-unanimously-named-rsa-conference-2017s-most). I completed by Bachelor's and
     Masters in MIT and my thesis advisors were [Frans Kaashoek](http://people.csail.mit.edu/kaashoek/) and
-    [Nickolai Zeldovich](http://people.csail.mit.edu/nickolai/). I am from Thessaloniki, Greece and started my academic career at the Aristotle University of Thessaloniki (AUTH).
+    [Nickolai Zeldovich](http://people.csail.mit.edu/nickolai/).
 email: elefthei@mit.edu
 description: Verification, Rocq, LLM, Logic, Ticl, Zippel, Haskell, Zero-knowledge, zkSNARK, Eleftherios, Ioannidis, MIT, Penn
 show_excerpts: true # set to true to show excerpts on the homepage
