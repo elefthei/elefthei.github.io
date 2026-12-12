@@ -23,7 +23,7 @@ sass:
   sass_dir: _sass
 plainwhite:
   name: Eleftherios "Lef" Ioannidis
-  tagline: "Programming Languages and Verification Researcher"
+  tagline: "Formal Verification Researcher"
   date_format: "%b %-d, %Y"
   sitemap: true # set to true to generate sitemap.xml content
   search: false # set to true to enable searchbar
